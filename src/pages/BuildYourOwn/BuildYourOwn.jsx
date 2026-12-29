@@ -131,10 +131,10 @@ function BuildYourOwn() {
             className="inline-flex items-center gap-3 font-serif text-2xl tracking-wide"
           >
             <img
-              src="/favicon-32x32.png"
+              src="/logo.png"
               alt=""
               aria-hidden="true"
-              className="h-8 w-8"
+              className="brand-logo h-8 w-8"
             />
             <span>MAISON HAVRE</span>
           </Link>

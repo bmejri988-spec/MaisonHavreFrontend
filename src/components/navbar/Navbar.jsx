@@ -101,10 +101,10 @@ function Navbar({
             <span className="flex items-center gap-0.5">
               <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center md:h-14 md:w-14 lg:h-16 lg:w-16">
               <img
-                src="/android-chrome-192x192.png"
+                src="/logo.png"
                 alt=""
                 aria-hidden="true"
-                className={`h-11 w-11 md:h-13 md:w-13 lg:h-14 lg:w-14 ${
+                className={`brand-logo h-11 w-11 md:h-13 md:w-13 lg:h-14 lg:w-14 ${
                   contained && !imageBackdrop && !scrolled
                     ? ''
                     : 'brightness-0 invert'
@@ -210,7 +210,7 @@ function Navbar({
         >
           <div className="mobile-nav-heading">
             <div className="mobile-nav-brand">
-              <img src="/android-chrome-192x192.png" alt="" aria-hidden="true" />
+              <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
               <span>Maison Havre</span>
             </div>
             <span>Explorer</span>

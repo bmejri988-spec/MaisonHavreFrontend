@@ -19,10 +19,10 @@ function Footer() {
               <span className="flex items-center gap-0.5">
                 <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center md:h-14 md:w-14 lg:h-16 lg:w-16">
                   <img
-                    src="/android-chrome-192x192.png"
+                    src="/logo.png"
                     alt=""
                     aria-hidden="true"
-                    className="h-11 w-11 brightness-0 md:h-13 md:w-13 lg:h-14 lg:w-14"
+                    className="brand-logo h-11 w-11 brightness-0 md:h-13 md:w-13 lg:h-14 lg:w-14"
                   />
                 </span>
                 <span className="relative z-50 shrink-0 whitespace-nowrap font-serif text-[1.55rem] leading-none tracking-[-0.05em] text-[#0C2B30] md:text-[1.9rem] lg:text-[2.1rem]">

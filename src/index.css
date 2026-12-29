@@ -1,6 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Fraunces:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
+.brand-logo {
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  object-fit: contain;
+  transform: translateZ(0);
+}
+
 /* =========================================================
    1. Global foundations
    ========================================================= */

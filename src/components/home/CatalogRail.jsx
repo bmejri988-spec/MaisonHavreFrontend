@@ -9,6 +9,8 @@ import {
   localizedRegion,
 } from '../../data/localization'
 
+const getCatalogImage = (item) => item.image || item.gallery?.[0]
+
 export function CatalogSlider({ label, desc, title, items, getDescription, getPath, cat, stacked = false }) {
   const [activeIndex, setActiveIndex] = useState(0)
   const [direction, setDirection] = useState(1)
@@ -16,12 +18,12 @@ export function CatalogSlider({ label, desc, title, items, getDescription, getPa
   const location = useLocation()
   const navigate = useNavigate()
   const currentItem = items[activeIndex]
-  const image = currentItem?.gallery?.[0] || currentItem?.image
+  const image = currentItem && getCatalogImage(currentItem)
 
   const batchStart = Math.floor(activeIndex / 3) * 3
   const batchImages = useMemo(
     () => items.slice(batchStart, batchStart + 3)
-      .map((item) => item.gallery?.[0] || item.image)
+      .map(getCatalogImage)
       .filter(Boolean),
     [batchStart, items]
   )
